@@ -1,0 +1,34 @@
+from setuptools import setup, find_packages
+
+setup(
+    name="agent4vul",
+    version="0.1.0",
+    packages=find_packages(),
+    install_requires=[
+        "fastapi==0.95.1",
+        "uvicorn==0.22.0",
+        "pydantic==1.10.7",
+        "sqlalchemy==2.0.12",
+        "python-multipart==0.0.6",
+        "aiofiles==23.1.0",
+        "python-dotenv==1.0.0",
+        "torch==2.0.1",
+        "transformers==4.29.2",
+        "numpy==1.24.3",
+        "pandas==2.0.1",
+        "scikit-learn==1.2.2",
+        "matplotlib==3.7.1",
+        "networkx==3.1",
+        "solidity-parser==0.0.7",
+        "web3==6.3.0",
+        "redis==4.5.5",
+        "pytest==7.3.1",
+        "pytest-asyncio==0.21.0",
+        "httpx==0.24.1",
+        "joblib==1.2.0",
+        "sentence-transformers==2.2.2",
+        "huggingface-hub==0.14.1",
+        "accelerate==0.19.0"
+    ],
+    python_requires=">=3.8",
+)
